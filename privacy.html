@@ -23,9 +23,9 @@
       <p class="date">Last updated: 11 December 2026</p>
     </header>
 
-    <p class="lead">TV Remote (also listed as "Remote for Android TV &amp; Box" and "Wi-Fi TV Remote &amp; Box Control") is a remote control app made by Aral Benli ("we"). This policy explains what the app does with your information.</p>
+    <p class="lead">TV Remote (also listed as <span class="pf-android">"Remote for Android TV &amp; Box" and </span>"Wi-Fi TV Remote &amp; Box Control") is a remote control app made by Aral Benli ("we"). This policy explains what the app does with your information.</p>
 
-    <div class="callout"><strong>In short:</strong> there is no account. The app talks to your TV directly over your home Wi-Fi or Bluetooth, and what it learns about your TVs stays on your phone. We collect anonymous usage statistics and crash reports to improve the app. The app shows no third-party ads.</div>
+    <div class="callout"><strong>In short:</strong> there is no account. The app talks to your TV directly over your home Wi-Fi<span class="pf-android"> or Bluetooth</span>, and what it learns about your TVs stays on your phone. We collect anonymous usage statistics and crash reports to improve the app. The app shows no third-party ads.</div>
 
     <ul class="glance">
       <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg><b>Account</b><span>None</span></li>
@@ -33,14 +33,14 @@
       <li><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Usage statistics</b><span>Anonymous</span></li>
       <li><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7l10 10M7 17L17 7"/></svg><b>Ads</b><span>None from third parties</span></li>
       <li><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg><b>Support email</b><span>Only if you send it</span></li>
-      <li><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><b>Payments</b><span>App Store / Google Play</span></li>
+      <li><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><b>Payments</b><span>App Store<span class="pf-android"> / Google Play</span></span></li>
     </ul>
 
     <section class="card">
       <h2>Your TV and your home network</h2>
       <p>To find and control your TV, the app works on your local network only. It never sends what it finds to us.</p>
       <ul>
-        <li><b>Finding TVs:</b> the app looks for TVs and streaming devices on your Wi-Fi (for example with mDNS / Bonjour and SSDP). On newer Android and iOS versions your phone asks for local network permission first.</li>
+        <li><b>Finding TVs:</b> the app looks for TVs and streaming devices on your Wi-Fi (for example with mDNS / Bonjour and SSDP). On newer <span class="pf-android">Android and </span>iOS versions your phone asks for local network permission first.</li>
         <li><b>Pairing and control:</b> button presses, text you type for the TV, volume and app launches go straight from your phone to the TV. Pairing keys and certificates are created and kept on your phone.</li>
         <li><b>Saved TVs:</b> the name, network address and, if available, the hardware (MAC) address of TVs you used are stored on your phone so the app can reconnect and wake the TV with Wake-on-LAN.</li>
         <li><b>Adding a TV by IP address:</b> if you type a TV's IP address, it is used only to connect to that TV.</li>
@@ -48,7 +48,7 @@
       </ul>
     </section>
 
-    <section class="card">
+    <section class="card pf-android">
       <h2>Bluetooth</h2>
       <p>If you choose to connect with Bluetooth, your phone acts as a Bluetooth keyboard and remote for your TV. The app asks for Bluetooth permission for this, and the connection is only between your phone and the TV. Nothing is sent to us.</p>
     </section>
@@ -56,12 +56,12 @@
     <section class="card">
       <h2>Data that stays on your phone</h2>
       <p>Your saved TVs, pairing keys, app shortcuts and your settings (for example lock-screen controls or the sleep timer) are stored only on your device. We do not have servers that store this data, and we cannot see it.</p>
-      <p>Lock-screen controls use a local notification (Android) or a Live Activity (iOS) on your device; no push service is used.</p>
+      <p>Lock-screen controls use <span class="pf-android">a local notification (Android) or a Live Activity (iOS)</span><span class="pf-ios">a Live Activity</span> on your device; no push service is used.</p>
     </section>
 
     <section class="card">
       <h2>Anonymous usage statistics</h2>
-      <p>To understand which features are used and where people get stuck, the app uses Google Firebase Analytics. It records events such as: finishing the introduction, that a TV was found, pairing started, succeeded or failed, connection lost, the keyboard, number pad or Bluetooth mode was opened, which TV type you picked when no TV was found (for example "Samsung" or "TV box"), that a TV was added by IP address (not the address itself), results of looking for Roku devices (how many were found, whether connecting worked or why not), which streaming app a shortcut opened (for example "Netflix"), the sleep-timer length, that the subscription screen was shown, a purchase and its plan type, and whether a card for another of our apps was shown or tapped.</p>
+      <p>To understand which features are used and where people get stuck, the app uses Google Firebase Analytics. It records events such as: finishing the introduction, that a TV was found, pairing started, succeeded or failed, connection lost, the keyboard<span class="pf-android">, number pad or Bluetooth mode</span><span class="pf-ios"> or number pad</span> was opened, which TV type you picked when no TV was found (for example "Samsung" or "TV box"), that a TV was added by IP address (not the address itself), results of looking for Roku devices (how many were found, whether connecting worked or why not), which streaming app a shortcut opened (for example "Netflix"), the sleep-timer length, that the subscription screen was shown, a purchase and its plan type, and whether a card for another of our apps was shown or tapped.</p>
       <p>Firebase also collects standard technical data such as an app-instance identifier, device model, operating system version, country/region and app version.</p>
       <p>These statistics <b>never include</b> your TV's name, IP or MAC address, what you type, or your clipboard. They are not used to identify you, for advertising or to track you across other apps and websites. Google processes this data under its own <a href="https://policies.google.com/privacy">privacy policy</a> and <a href="https://firebase.google.com/terms/data-processing-terms">Firebase terms</a>.</p>
     </section>
@@ -83,7 +83,7 @@
 
     <section class="card">
       <h2>Purchases</h2>
-      <p>If you subscribe to Premium, the payment is handled entirely by the App Store or Google Play. We do not receive your payment details. To know whether Premium is active, the app uses RevenueCat, which receives your purchase history from the store, an anonymous ID created by the app and basic device information. RevenueCat processes this under its own <a href="https://www.revenuecat.com/privacy">privacy policy</a>.</p>
+      <p>If you subscribe to Premium, the payment is handled entirely by the App Store<span class="pf-android"> or Google Play</span>. We do not receive your payment details. To know whether Premium is active, the app uses RevenueCat, which receives your purchase history from the store, an anonymous ID created by the app and basic device information. RevenueCat processes this under its own <a href="https://www.revenuecat.com/privacy">privacy policy</a>.</p>
       <p>The app may ask you to rate it with the store's own review prompt; your rating goes to the store, not to us.</p>
     </section>
 
@@ -102,7 +102,7 @@
       <ul>
         <li>Uninstalling TV Remote deletes everything stored on the device, including your saved TVs and pairing keys.</li>
         <li>To have the data linked to you deleted, email <b>support@aralbenli.com</b> with the subject "TV Remote: delete my data". If you can, add your purchase ID (Settings → Support fills it in). We delete it within 30 days and confirm by email.</li>
-        <li>This covers usage statistics and crash reports (app-instance identifier), your support emails and your RevenueCat purchase record. Records the App Store or Google Play keep about a payment are deleted by the store under its own rules.</li>
+        <li>This covers usage statistics and crash reports (app-instance identifier), your support emails and your RevenueCat purchase record. Records <span class="pf-android">the App Store or Google Play keep</span><span class="pf-ios">the App Store keeps</span> about a payment are deleted by the store under its own rules.</li>
         <li>If you don't ask, usage statistics are kept for at most 14 months, crash reports for 90 days, and support emails only as long as needed to answer you.</li>
       </ul>
     </section>
@@ -132,9 +132,9 @@
       <p class="date">Son güncelleme: 11 Aralık 2026</p>
     </header>
 
-    <p class="lead">TV Remote (mağazalarda "Remote for Android TV &amp; Box" ve "Wi-Fi TV Remote &amp; Box Control" adlarıyla da yer alır), Aral Benli tarafından geliştirilen bir kumanda uygulamasıdır. Bu metin, uygulamanın bilgilerinizle ne yaptığını açıklar.</p>
+    <p class="lead">TV Remote (mağazalarda <span class="pf-android">"Remote for Android TV &amp; Box" ve </span>"Wi-Fi TV Remote &amp; Box Control" <span class="pf-android">adlarıyla</span><span class="pf-ios">adıyla</span> da yer alır), Aral Benli tarafından geliştirilen bir kumanda uygulamasıdır. Bu metin, uygulamanın bilgilerinizle ne yaptığını açıklar.</p>
 
-    <div class="callout"><strong>Kısaca:</strong> hesap yok. Uygulama TV'nizle doğrudan ev Wi-Fi'niz veya Bluetooth üzerinden konuşur; TV'leriniz hakkında öğrendikleri telefonunuzda kalır. Uygulamayı geliştirmek için anonim kullanım istatistikleri ve çökme raporları toplanır. Uygulama üçüncü taraf reklamı göstermez.</div>
+    <div class="callout"><strong>Kısaca:</strong> hesap yok. Uygulama TV'nizle doğrudan ev Wi-Fi'niz<span class="pf-android"> veya Bluetooth</span> üzerinden konuşur; TV'leriniz hakkında öğrendikleri telefonunuzda kalır. Uygulamayı geliştirmek için anonim kullanım istatistikleri ve çökme raporları toplanır. Uygulama üçüncü taraf reklamı göstermez.</div>
 
     <ul class="glance">
       <li><svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 4-6 8-6s8 2 8 6"/><path d="M3 3l18 18"/></svg><b>Hesap</b><span>Yok</span></li>
@@ -142,14 +142,14 @@
       <li><svg viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></svg><b>Kullanım istatistikleri</b><span>Anonim</span></li>
       <li><svg viewBox="0 0 24 24"><path d="M12 3v18M7 7l10 10M7 17L17 7"/></svg><b>Reklam</b><span>Üçüncü taraf yok</span></li>
       <li><svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="M2 6l10 7 10-7"/></svg><b>Destek e-postası</b><span>Yalnızca gönderirseniz</span></li>
-      <li><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><b>Ödemeler</b><span>App Store / Google Play</span></li>
+      <li><svg viewBox="0 0 24 24"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></svg><b>Ödemeler</b><span>App Store<span class="pf-android"> / Google Play</span></span></li>
     </ul>
 
     <section class="card">
       <h2>TV'niz ve ev ağınız</h2>
       <p>Uygulama TV'nizi bulmak ve kontrol etmek için yalnızca yerel ağınızda çalışır. Bulduklarını asla bize göndermez.</p>
       <ul>
-        <li><b>TV bulma:</b> uygulama Wi-Fi ağınızdaki TV ve yayın cihazlarını arar (ör. mDNS / Bonjour ve SSDP ile). Yeni Android ve iOS sürümlerinde telefonunuz önce yerel ağ izni ister.</li>
+        <li><b>TV bulma:</b> uygulama Wi-Fi ağınızdaki TV ve yayın cihazlarını arar (ör. mDNS / Bonjour ve SSDP ile). Yeni <span class="pf-android">Android ve </span>iOS sürümlerinde telefonunuz önce yerel ağ izni ister.</li>
         <li><b>Eşleme ve kontrol:</b> tuş basışları, TV için yazdığınız metin, ses ve uygulama açma komutları telefonunuzdan doğrudan TV'ye gider. Eşleme anahtarları ve sertifikalar telefonunuzda oluşturulur ve saklanır.</li>
         <li><b>Kayıtlı TV'ler:</b> kullandığınız TV'lerin adı, ağ adresi ve varsa donanım (MAC) adresi, uygulama yeniden bağlanabilsin ve TV'yi Wake-on-LAN ile uyandırabilsin diye telefonunuzda saklanır.</li>
         <li><b>IP adresiyle TV ekleme:</b> bir TV'nin IP adresini yazarsanız, yalnızca o TV'ye bağlanmak için kullanılır.</li>
@@ -157,7 +157,7 @@
       </ul>
     </section>
 
-    <section class="card">
+    <section class="card pf-android">
       <h2>Bluetooth</h2>
       <p>Bluetooth ile bağlanmayı seçerseniz telefonunuz TV'niz için Bluetooth klavye ve kumanda gibi çalışır. Uygulama bunun için Bluetooth izni ister; bağlantı yalnızca telefonunuzla TV arasındadır. Bize hiçbir şey gönderilmez.</p>
     </section>
@@ -165,12 +165,12 @@
     <section class="card">
       <h2>Telefonunuzda kalan veriler</h2>
       <p>Kayıtlı TV'leriniz, eşleme anahtarları, uygulama kısayolları ve ayarlarınız (ör. kilit ekranı kontrolleri veya uyku zamanlayıcısı) yalnızca cihazınızda saklanır. Bu verileri saklayan sunucularımız yoktur ve onları göremeyiz.</p>
-      <p>Kilit ekranı kontrolleri cihazınızda yerel bir bildirim (Android) veya Canlı Etkinlik (iOS) kullanır; anlık bildirim (push) servisi kullanılmaz.</p>
+      <p>Kilit ekranı kontrolleri cihazınızda <span class="pf-android">yerel bir bildirim (Android) veya Canlı Etkinlik (iOS)</span><span class="pf-ios">Canlı Etkinlik</span> kullanır; anlık bildirim (push) servisi kullanılmaz.</p>
     </section>
 
     <section class="card">
       <h2>Anonim kullanım istatistikleri</h2>
-      <p>Hangi özelliklerin kullanıldığını ve kullanıcıların nerede takıldığını anlamak için uygulama Google Firebase Analytics kullanır. Şu tür olaylar kaydedilir: tanıtımın bitirilmesi, bir TV bulunduğu, eşlemenin başladığı, başarılı olduğu veya başarısız olduğu, bağlantının koptuğu, klavye, sayı tuşları veya Bluetooth modunun açıldığı, TV bulunamadığında seçtiğiniz TV türü (ör. "Samsung" veya "TV kutusu"), IP adresiyle TV eklendiği (adresin kendisi değil), Roku cihazı arama sonuçları (kaç tane bulunduğu, bağlanmanın işe yarayıp yaramadığı ya da neden yaramadığı), bir kısayolun açtığı yayın uygulaması (ör. "Netflix"), uyku zamanlayıcısı süresi, abonelik ekranının gösterildiği, bir satın alma ve plan türü, diğer uygulamalarımızdan birinin kartının gösterilip dokunulduğu.</p>
+      <p>Hangi özelliklerin kullanıldığını ve kullanıcıların nerede takıldığını anlamak için uygulama Google Firebase Analytics kullanır. Şu tür olaylar kaydedilir: tanıtımın bitirilmesi, bir TV bulunduğu, eşlemenin başladığı, başarılı olduğu veya başarısız olduğu, bağlantının koptuğu, klavye<span class="pf-android">, sayı tuşları veya Bluetooth modunun</span><span class="pf-ios"> veya sayı tuşlarının</span> açıldığı, TV bulunamadığında seçtiğiniz TV türü (ör. "Samsung" veya "TV kutusu"), IP adresiyle TV eklendiği (adresin kendisi değil), Roku cihazı arama sonuçları (kaç tane bulunduğu, bağlanmanın işe yarayıp yaramadığı ya da neden yaramadığı), bir kısayolun açtığı yayın uygulaması (ör. "Netflix"), uyku zamanlayıcısı süresi, abonelik ekranının gösterildiği, bir satın alma ve plan türü, diğer uygulamalarımızdan birinin kartının gösterilip dokunulduğu.</p>
       <p>Firebase ayrıca uygulama örneği kimliği, cihaz modeli, işletim sistemi sürümü, ülke/bölge ve uygulama sürümü gibi standart teknik verileri toplar.</p>
       <p>Bu istatistikler TV'nizin adını, IP veya MAC adresini, yazdıklarınızı ya da panonuzu <b>asla içermez</b>. Sizi tanımlamak, reklam yapmak veya sizi başka uygulama ve sitelerde izlemek için kullanılmaz. Google bu verileri kendi <a href="https://policies.google.com/privacy">gizlilik politikası</a> ve <a href="https://firebase.google.com/terms/data-processing-terms">Firebase koşulları</a> kapsamında işler.</p>
     </section>
@@ -192,7 +192,7 @@
 
     <section class="card">
       <h2>Satın almalar</h2>
-      <p>Premium'a abone olursanız ödeme tamamen App Store veya Google Play tarafından yapılır. Ödeme bilgileriniz bize ulaşmaz. Premium'un etkin olup olmadığını bilmek için uygulama RevenueCat kullanır; RevenueCat mağazadan satın alma geçmişinizi, uygulamanın oluşturduğu anonim bir kimliği ve temel cihaz bilgilerini alır ve bunları kendi <a href="https://www.revenuecat.com/privacy">gizlilik politikası</a> kapsamında işler.</p>
+      <p>Premium'a abone olursanız ödeme tamamen App Store<span class="pf-android"> veya Google Play</span> tarafından yapılır. Ödeme bilgileriniz bize ulaşmaz. Premium'un etkin olup olmadığını bilmek için uygulama RevenueCat kullanır; RevenueCat mağazadan satın alma geçmişinizi, uygulamanın oluşturduğu anonim bir kimliği ve temel cihaz bilgilerini alır ve bunları kendi <a href="https://www.revenuecat.com/privacy">gizlilik politikası</a> kapsamında işler.</p>
       <p>Uygulama, mağazanın kendi değerlendirme penceresiyle puan vermenizi isteyebilir; puanınız bize değil mağazaya gider.</p>
     </section>
 
@@ -211,7 +211,7 @@
       <ul>
         <li>TV Remote'u kaldırmak, kayıtlı TV'ler ve eşleme anahtarları dahil cihazda saklanan her şeyi siler.</li>
         <li>Sizinle ilişkili verilerin silinmesi için <b>support@aralbenli.com</b> adresine "TV Remote: verilerimi sil" konulu bir e-posta gönderin. Mümkünse satın alma kimliğinizi ekleyin (Ayarlar → Destek bunu kendisi yazar). Verileri 30 gün içinde siler ve e-postayla bildiririz.</li>
-        <li>Buna kullanım istatistikleri ve çökme raporları (uygulama örneği kimliği), destek e-postalarınız ve RevenueCat satın alma kaydınız dahildir. App Store veya Google Play'in bir ödeme hakkında tuttuğu kayıtları mağaza kendi kurallarına göre siler.</li>
+        <li>Buna kullanım istatistikleri ve çökme raporları (uygulama örneği kimliği), destek e-postalarınız ve RevenueCat satın alma kaydınız dahildir. <span class="pf-android">App Store veya Google Play'in</span><span class="pf-ios">App Store'un</span> bir ödeme hakkında tuttuğu kayıtları mağaza kendi kurallarına göre siler.</li>
         <li>Silme istemezseniz kullanım istatistikleri en fazla 14 ay, çökme raporları 90 gün, destek e-postaları ise yalnızca size yanıt vermek için gerektiği sürece saklanır.</li>
       </ul>
     </section>

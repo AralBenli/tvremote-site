@@ -253,3 +253,8 @@ footer {
 
 /* In the app the back arrow leaves the page; each page has its own entry in Settings. */
 html[data-app="1"] footer a { display: none; }
+
+/* ?platform=ios (theme.js): the iOS app and App Review see iOS wording only. Without it, the page is the Play version. */
+.pf-ios { display: none; }
+html[data-platform="ios"] .pf-android { display: none !important; }
+html[data-platform="ios"] span.pf-ios { display: inline; }
